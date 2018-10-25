@@ -2,4 +2,4 @@ humedad=input("humedad:")
 if humedad >= 80:
     print "Tengo que cojer el paraguas"
 else:
-    print "No necesito el paragus"
+    print "No necesito el paraguas"
